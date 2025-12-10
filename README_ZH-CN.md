@@ -104,3 +104,6 @@
 感谢:
 
 ![Sponsor List](https://em-ide.com/sponsor_list/image.png)
+
+
+# 验证 vscode 插件的合并请求。
